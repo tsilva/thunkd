@@ -29,3 +29,7 @@ Rebuild with:
 make icons
 make play-assets
 ```
+
+## License
+
+[MIT License](../../LICENSE).
