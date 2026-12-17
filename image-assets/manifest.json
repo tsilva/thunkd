@@ -1,0 +1,11 @@
+{
+  "project_name": "Thunkd",
+  "assets": [
+    {
+      "key": "root-logo",
+      "path": "../logo.png",
+      "width": 1024,
+      "height": 928
+    }
+  ]
+}

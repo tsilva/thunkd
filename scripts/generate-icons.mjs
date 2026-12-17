@@ -203,8 +203,8 @@ async function main() {
   await writeFile(resolve(IMAGES, "favicon.png"), favicon);
   console.log(`-> Favicon: ${resolve(IMAGES, "favicon.png")}`);
 
-  await writeFile(resolve(ROOT, "logo.png"), logo);
-  console.log(`-> README logo: ${resolve(ROOT, "logo.png")}`);
+  await writeFile(resolve(BRANDING, "play-banner.png"), logo);
+  console.log(`-> Google Play banner: ${resolve(BRANDING, "play-banner.png")}`);
 }
 
 main().catch((err) => {

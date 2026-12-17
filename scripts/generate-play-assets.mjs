@@ -11,7 +11,7 @@ const PLAY = resolve(ROOT, "assets", "google-play");
 const RAW = resolve(PLAY, "raw");
 const IMAGES = resolve(ROOT, "assets", "images");
 const BRANDING = resolve(ROOT, "assets", "branding");
-const README_LOGO = resolve(ROOT, "logo.png");
+const PLAY_BANNER = resolve(BRANDING, "play-banner.png");
 
 const BRAND = {
   midnight: "#07152B",
@@ -117,7 +117,7 @@ async function finalizeScreenshot(inputPath, outputPath) {
 }
 
 async function buildFeatureGraphic() {
-  const logo = await readFile(README_LOGO);
+  const logo = await readFile(PLAY_BANNER);
   const logoDataUri = dataUri(
     await sharp(logo).resize(720, 252, { fit: "contain" }).png().toBuffer(),
   );

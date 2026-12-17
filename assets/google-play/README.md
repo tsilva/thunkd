@@ -23,6 +23,8 @@ Raw app captures used for the screenshots:
 
 The final screenshots are resized from real in-app captures. They intentionally avoid device frames and invented mock UI so the Play listing reflects the actual product.
 
+`make icons` writes the wide Google Play banner to `../branding/play-banner.png`. The root `logo.png` is reserved for the README.
+
 Rebuild with:
 
 ```bash
