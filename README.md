@@ -6,6 +6,12 @@
   <!-- repo-tagline:end -->
 </p>
 
+<p align="center">
+  <a href="https://github.com/tsilva/thunkd/actions/workflows/ci.yml?query=branch%3Amain"><img src="https://img.shields.io/github/actions/workflow/status/tsilva/thunkd/ci.yml?branch=main&amp;label=CI" alt="CI workflow status on main" /></a>
+  <a href="https://github.com/tsilva/thunkd/blob/main/.github/workflows/ci.yml"><img src="https://img.shields.io/badge/Node.js%20tested-22-blue" alt="Tested with Node.js 22" /></a>
+  <a href="https://github.com/tsilva/thunkd/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue" alt="MIT license" /></a>
+</p>
+
 Thunkd is a one-screen app for capturing a thought by typing or speaking.
 Its intended delivery target is your own Gmail inbox.
 
