@@ -22,7 +22,7 @@ concurrency:
 
 jobs:
   review-dependencies:
-    uses: tsilva/.github/.github/workflows/dependency-review.yml@f7f420a0b712f3a7a7bcd9d74625483768d722ed
+    uses: tsilva/.github/.github/workflows/dependency-review.yml@0fe5660cbfb9aa3b9f701ea30fbdc08b6e043416
     with:
       allow-ghsas: GHSA-5p2g-fcmc-qvqq, GHSA-w3rx-r6r6-pgpr # Locally patched. See the image-size regression test.
 
