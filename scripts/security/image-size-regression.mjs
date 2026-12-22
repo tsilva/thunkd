@@ -99,7 +99,7 @@ if (!isMainThread) {
 
   const expoCliRequire = createRequire(expoRequire.resolve("@expo/cli/package.json"));
   const tarPackage = expoCliRequire("tar/package.json");
-  assert.equal(tarPackage.version, "7.5.22");
+  assert.equal(tarPackage.version, "8.1.12");
 
   const temporaryDirectory = await mkdtemp(join(tmpdir(), "thunkd-security-"));
   try {
