@@ -36,7 +36,7 @@ jobs:
       pull-requests: read
     steps:
       - name: Scan repository history
-        uses: tsilva/.github/.github/actions/release-secret-scan@c6e7bfcfcea08a9ccb5612c09796e227109a5150
+        uses: tsilva/.github/.github/actions/release-secret-scan@c73183789a39ae9cb2543ae5c3059c8cbe64121a
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITLEAKS_ENABLE_COMMENTS: "false"
